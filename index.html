@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build Your Own X — Tutorial Directory</title>
+<link rel="stylesheet" href="style.css">
+<header><nav>
+<a href="./" class="brand"><svg viewBox="0 0 34 36" width="34" fill="#fb6026"><path d="M17 0 34 9 17 18 0 9ZM0 13l17 9 17-9v5l-17 9-17-9zm0 9 17 9 17-9v5l-17 9-17-9z"/></svg>Build Your Own <em>X</em></a>
+<button id="saved"><i data-icon="bookmark"></i>Saved</button>
+<a class="github" href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noopener" aria-label="View repository on GitHub"><svg width="19" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.39v-1.49c-2.23.49-2.7-.94-2.7-.94-.36-.93-.89-1.18-.89-1.18-.73-.5.05-.49.05-.49.81.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.66 7.66 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.08-1.88 3.75-3.66 3.95.29.25.54.74.54 1.49v2.19c0 .22.14.46.55.39A8 8 0 0 0 8 0"/></svg><span>GitHub</span><i data-icon="out"></i></a>
+</nav></header>
+<main>
+<section><h1>Learn by building<em>.</em></h1>
+<p>Explore step-by-step tutorials for building your favorite technologies from scratch.</p>
+<div id="stats"></div></section>
+<div class="filters"><label><i data-icon="search"></i><input type="search" placeholder="Search categories, tutorials, or languages..." aria-label="Search"><kbd>/</kbd></label>
+<label><i data-icon="code"></i><select aria-label="Filter by language"><option value="">All languages</option></select><i data-icon="down"></i></label></div>
+<div class="toolbar"><button id="back" aria-label="Back to categories" hidden>←</button><h2>Categories</h2><b id="count"></b>
+<div id="views"><button aria-label="Grid view"><i data-icon="grid"></i></button><button aria-label="List view"><i data-icon="list"></i></button></div></div>
+<div id="results" aria-live="polite">Loading tutorials…</div>
+</main>
+<script src="app.js"></script>
+</html>
